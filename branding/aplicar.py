@@ -80,7 +80,9 @@ trocar(idx, 'class="bg-light w-100 h-100 d-flex align-items-center"',
        'class="w-100 h-100 d-flex align-items-center" style="background-color:#111314"')
 trocar(idx, URL_UPSTREAM, SITE, regex=True)
 trocar(idx, "</head>",
-       "\t<link rel=\"stylesheet\" href=\"{% static 'custom/stratechna_overrides.css' %}\">\n</head>")
+       "\t<link rel=\"stylesheet\" href=\"{% static 'custom/stratechna_overrides.css' %}\">\n"
+       # 22-11-2026: barra de apps do Orbit (botão para saltar entre as apps)
+       "\t<script src=\"https://orbit.stratechna.com/assets/orbit/js/orbit-barra-loader.js\" data-app=\"docs\" data-sitio=\"baixo-esquerda\" defer></script>\n</head>")
 
 # ── 3. Template do login e das restantes páginas de conta ──────────────────
 base = TEMPLATES / "paperless-ngx/base.html"
