@@ -15,7 +15,7 @@ body {
 button, input, select, textarea { font-family: inherit !important; }
 
 .form-accounts {
-  background: #1a2a33 !important;
+  background: #161a1d !important;
   border: 1px solid rgba(255, 255, 255, .10) !important;
   border-radius: 12px;
   padding: 2rem;
